@@ -1,4 +1,4 @@
-# SR Electronics Park — Sovereign POS
+# Gemini PoS — SR Electronics Park
 
 **An Enterprise of Salsabilah Amin Limited** • **Powered by Gemini**
 
@@ -24,7 +24,7 @@ A 100% browser-based, single-file Point of Sale (POS), inventory, and accounting
 - **Bilingual Interface (`BN` / `EN`):** Instant switching between Bengali and English navigation labels.
 - **Theme Toggle (`Dark` / `Light`):** Sovereign dark mode with golden 3D `SR` monogram and electric cyan/gold glow, plus a high-contrast light mode.
 - **Quick Calculator:** Built-in modal calculator accessible from the top header.
-- **Print-Ready Receipts:** Dedicated `@media print` styling for clean thermal or A4 invoice printing.
+- **Print-Ready Receipts:** Dedicated `@media print` styling optimized for A4/A5 inkjet printers (e.g., **Canon PIXMA G3010**) as well as thermal receipt printing.
 
 ## Tech Stack
 
@@ -38,16 +38,5 @@ A 100% browser-based, single-file Point of Sale (POS), inventory, and accounting
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/alaminsohagofficial/salsabilah-empire-pos.git
-   cd salsabilah-empire-pos
-   ```
-2. Open `index.html` directly in any modern web browser, or deploy the repository with **GitHub Pages** for instant web access.
-
-## Data Sovereignty & Backup
-
-- No data is transmitted to external servers; all records remain in your local browser storage.
-- Use **রিপোর্ট ও ডেটা ব্যাকআপ → সম্পূর্ণ ব্যাকআপ (JSON)** regularly to download a portable backup file (or import `sr_electronics_real_backup.json` via **ব্যাকআপ রিস্টোর (JSON)** to sync across devices).
-
----
-
-**SR Electronics Park** — An Enterprise of Salsabilah Amin Limited • **Powered by Gemini**
+   git clone [https://github.com/alaminsohagofficial/gemini-pos.git](https://github.com/alaminsohagofficial/gemini-pos.git)
+   cd gemini-pos
